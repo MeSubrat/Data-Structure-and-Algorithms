@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/2685-count-the-number-of-complete-components) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0547-number-of-provinces) |
 | [0802-find-eventual-safe-states](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0802-find-eventual-safe-states) |
+| [2076-process-restricted-friend-requests](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/3310-remove-methods-from-project) |
