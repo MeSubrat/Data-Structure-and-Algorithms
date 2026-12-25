@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0802-find-eventual-safe-states) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0733-flood-fill) |
 | [0802-find-eventual-safe-states](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0802-find-eventual-safe-states) |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/1140-stone-game-ii) |
@@ -574,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/MeSubrat/Data-Structure-and-Algorithms/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
